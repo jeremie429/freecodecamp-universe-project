@@ -201,7 +201,8 @@ CREATE TABLE public.sun (
     name character varying(100) NOT NULL,
     size numeric,
     description text,
-    galaxy_id integer NOT NULL
+    galaxy_id integer NOT NULL,
+    is_hot boolean
 );
 
 
@@ -342,6 +343,9 @@ INSERT INTO public.star VALUES (6, 5, 'star 6', 'description star 6', 986542);
 -- Data for Name: sun; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
+INSERT INTO public.sun VALUES (1, 'sun 1', 100, NULL, 1, NULL);
+INSERT INTO public.sun VALUES (2, 'sun 2', 100, NULL, 1, NULL);
+INSERT INTO public.sun VALUES (3, 'sun 3', 100, NULL, 1, NULL);
 
 
 --
@@ -376,7 +380,7 @@ SELECT pg_catalog.setval('public.star_star_id_seq', 6, true);
 -- Name: sun_sun_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.sun_sun_id_seq', 1, false);
+SELECT pg_catalog.setval('public.sun_sun_id_seq', 3, true);
 
 
 --
